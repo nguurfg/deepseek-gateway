@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DeepSeek 大肥鱼(蓝鲸) 应用图标: 单 vector 含圆角背景 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 圆角背景(DeepSeek 蓝) -->
+    <path android:fillColor="#4D6BFE"
+        android:pathData="M20,20 L88,20 A18,18 0 0 1 106,38 L106,70 A18,18 0 0 1 88,88 L20,88 A18,18 0 0 1 2,70 L2,38 A18,18 0 0 1 20,20 Z"/>
+    <!-- 鲸鱼身体(白色圆胖) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,40 C40,40 30,50 30,62 C30,74 41,82 54,82 C67,82 78,74 78,62 C78,50 68,40 54,40 Z"/>
+    <!-- 腹部浅色 -->
+    <path android:fillColor="#E8EDFF"
+        android:pathData="M54,60 C42,60 36,68 38,76 C44,82 64,82 70,76 C72,68 66,60 54,60 Z"/>
+    <!-- 上翘尾巴(深蓝) -->
+    <path android:fillColor="#3B4FD8"
+        android:pathData="M72,44 L88,32 L86,52 Z"/>
+    <!-- 眼睛 -->
+    <path android:fillColor="#3B4FD8"
+        android:pathData="M42,58 m-4.5,0 a4.5,4.5 0 1,1 9,0 a4.5,4.5 0 1,1 -9,0"/>
+    <!-- 微笑嘴 -->
+    <path android:strokeColor="#3B4FD8" android:strokeWidth="3"
+        android:pathData="M38,70 C44,77 64,77 70,70"
+        android:strokeLineCap="round"/>
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- 鲸鱼身体(圆胖) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,10 C18,10 8,20 8,34 C8,47 19,54 32,54 C45,54 56,47 56,34 C56,20 46,10 32,10 Z"/>
+    <!-- 腹部高光 -->
+    <path android:fillColor="#E8EDFF"
+        android:pathData="M32,30 C20,30 14,38 16,46 C22,52 42,52 48,46 C50,38 44,30 32,30 Z"/>
+    <!-- 上翘尾巴(DeepSeek 蓝) -->
+    <path android:fillColor="#4D6BFE"
+        android:pathData="M46,14 L58,4 L56,20 Z"/>
+    <!-- 眼睛 -->
+    <path android:fillColor="#4D6BFE"
+        android:pathData="M22,34 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0"/>
+    <!-- 微笑嘴 -->
+    <path android:strokeColor="#4D6BFE" android:strokeWidth="2.5"
+        android:pathData="M18,44 C24,50 40,50 44,44"
+        android:strokeLineCap="round"/>
+</vector>
